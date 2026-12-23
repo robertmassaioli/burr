@@ -6,6 +6,7 @@ mod interference;
 mod load_status;
 mod motion;
 mod project;
+mod spacemouse;
 mod viewer;
 
 fn main() {
